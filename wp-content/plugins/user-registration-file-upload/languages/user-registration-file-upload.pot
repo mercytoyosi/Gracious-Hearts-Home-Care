@@ -1,0 +1,251 @@
+# Copyright (C) 2025 WPEverest
+# This file is distributed under the GNU General Public License v3.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: User Registration File Upload 1.3.17\n"
+"Report-Msgid-Bugs-To: help@wpeverest.com\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-07-17T08:34:09+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: user-registration-file-upload\n"
+
+#. Plugin Name of the plugin
+msgid "User Registration File Upload"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://wpuserregistration.com/features/file-uploads"
+msgstr ""
+
+#. Description of the plugin
+msgid "File upload addon for user registration plugin."
+msgstr ""
+
+#. Author of the plugin
+msgid "WPEverest"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://wpuserregistration.com"
+msgstr ""
+
+#: includes/admin/class-urfu-admin.php:172
+msgid "Please enable <code>ZipArchive</code> extension or please contact with your hosting provider."
+msgstr ""
+
+#: includes/admin/class-urfu-admin.php:176
+#: includes/class-urfu-uploaded-data.php:97
+msgid "Attachment not found."
+msgstr ""
+
+#: includes/admin/class-urfu-admin.php:217
+#: includes/admin/class-urfu-admin.php:328
+msgid "Upload file"
+msgstr ""
+
+#: includes/admin/class-urfu-admin.php:329
+msgid "Use this file"
+msgstr ""
+
+#: includes/admin/class-urfu-admin.php:330
+#: includes/admin/class-urfu-admin.php:353
+#: includes/class-urfu-frontend.php:473
+msgid "You can upload up to %qty% files"
+msgstr ""
+
+#: includes/admin/class-urfu-admin.php:401
+msgid "Maximum number limit on uploads"
+msgstr ""
+
+#: includes/admin/class-urfu-admin.php:405
+msgid "Limit the number of files users can upload."
+msgstr ""
+
+#: includes/admin/settings/class-urfu-settings-file.php:36
+msgid "File Uploads"
+msgstr ""
+
+#: includes/admin/settings/class-urfu-settings-file.php:58
+msgid "Maximum file size allowed for upload is greater than "
+msgstr ""
+
+#: includes/admin/settings/class-urfu-settings-file.php:101
+msgid "Download Attachments"
+msgstr ""
+
+#: includes/admin/settings/class-urfu-settings-file.php:112
+#: includes/functions-urfu-core.php:71
+msgid "Upload Settings"
+msgstr ""
+
+#: includes/admin/settings/class-urfu-settings-file.php:113
+#: includes/admin/settings/class-urfu-settings-file.php:132
+msgid "Uploaded Files"
+msgstr ""
+
+#: includes/admin/settings/class-urfu-settings-file.php:135
+msgid "Download Uploaded Files"
+msgstr ""
+
+#: includes/admin/settings/class-urfu-settings-file.php:140
+msgid "Select Registration Forms"
+msgstr ""
+
+#: includes/admin/settings/class-urfu-settings-file.php:141
+msgid "Choose registration forms for attachment downloads."
+msgstr ""
+
+#: includes/class-urfu-ajax.php:120
+#: includes/class-urfu-ajax.php:329
+msgid "Nonce error, please reload."
+msgstr ""
+
+#: includes/class-urfu-ajax.php:135
+msgid "Empty file."
+msgstr ""
+
+#: includes/class-urfu-ajax.php:168
+msgid "File size exceed, please upload file less than %d KB."
+msgstr ""
+
+#: includes/class-urfu-ajax.php:178
+msgid "The form you are trying to submit not found."
+msgstr ""
+
+#: includes/class-urfu-ajax.php:186
+msgid "The file upload field you are trying to upload files to not found in the current form."
+msgstr ""
+
+#: includes/class-urfu-ajax.php:254
+#: includes/class-urfu-ajax.php:262
+msgid "Invalid file type, please contact with site administrator."
+msgstr ""
+
+#: includes/class-urfu-ajax.php:273
+msgid "Upload path permission deny."
+msgstr ""
+
+#: includes/class-urfu-ajax.php:301
+msgid "File cannot be uploaded"
+msgstr ""
+
+#: includes/class-urfu-ajax.php:333
+msgid "Invalid request. No file data received."
+msgstr ""
+
+#: includes/class-urfu-ajax.php:340
+msgid "Original file not found."
+msgstr ""
+
+#: includes/class-urfu-ajax.php:351
+msgid "Upload path permission denied."
+msgstr ""
+
+#: includes/class-urfu-ajax.php:360
+msgid "Failed to move the file."
+msgstr ""
+
+#: includes/class-urfu-frontend.php:368
+#: includes/form/views/admin/admin-file.php:23
+msgid "Drop your file here or click here to upload"
+msgstr ""
+
+#: includes/class-urfu-frontend.php:371
+msgid "You can upload up to %d files"
+msgstr ""
+
+#: includes/class-urfu-frontend.php:471
+msgid "Uploading..."
+msgstr ""
+
+#: includes/class-urfu-frontend.php:472
+msgid "Something wrong, please try again."
+msgstr ""
+
+#: includes/class-urfu-frontend.php:474
+msgid "File size exceed, please upload file less than %qty% MB."
+msgstr ""
+
+#: includes/class-urfu-install.php:120
+msgid "View User Registration Settings"
+msgstr ""
+
+#: includes/class-urfu-install.php:120
+msgid "Settings"
+msgstr ""
+
+#: includes/class-urfu-uploaded-data.php:99
+msgid "File not found."
+msgstr ""
+
+#: includes/form/class-ur-file.php:49
+#: includes/form/class-ur-file.php:55
+msgid "File Upload"
+msgstr ""
+
+#: includes/form/settings/class-ur-setting-file.php:60
+#: includes/form/settings/class-ur-setting-file.php:67
+msgid "Custom Class"
+msgstr ""
+
+#: includes/form/settings/class-ur-setting-file.php:68
+msgid "Class name to embed in this field."
+msgstr ""
+
+#: includes/form/settings/class-ur-setting-file.php:72
+#: includes/functions-urfu-core.php:79
+msgid "Valid File Types"
+msgstr ""
+
+#: includes/form/settings/class-ur-setting-file.php:80
+#: includes/functions-urfu-core.php:80
+msgid "Choose valid file types allowed for uploads"
+msgstr ""
+
+#: includes/form/settings/class-ur-setting-file.php:84
+#: includes/functions-urfu-core.php:90
+msgid "Max File Size Allowed"
+msgstr ""
+
+#: includes/form/settings/class-ur-setting-file.php:91
+msgid "Enter the max file size, in Kb, to allow. If left blank, the value defaults to the maximum size the server allows which is %s."
+msgstr ""
+
+#: includes/form/views/admin/admin-file.php:26
+msgid "You can upload up to 1 files."
+msgstr ""
+
+#: includes/functions-urfu-core.php:74
+msgid "File Upload Settings"
+msgstr ""
+
+#: includes/functions-urfu-core.php:91
+msgid "Maximum file size allowed for upload. Enter file size in Kb. Leave the field empty for upload file size upto "
+msgstr ""
+
+#: includes/functions-urfu-core.php:249
+#: includes/functions-urfu-core.php:261
+msgid "Sorry, you cannot upload this file type for this field."
+msgstr ""
+
+#: includes/functions-urfu-core.php:268
+msgid "An error occurred, please try again later."
+msgstr ""
+
+#: includes/functions-urfu-core.php:328
+msgid "User Registration File Upload  requires %s version 4.0.0 or greater to work"
+msgstr ""
+
+#: includes/functions-urfu-core.php:328
+msgid "User Registration Pro"
+msgstr ""
+
+#: user-registration-file-upload.php:68
+#: user-registration-file-upload.php:77
+msgid "Cheatin&#8217; huh?"
+msgstr ""

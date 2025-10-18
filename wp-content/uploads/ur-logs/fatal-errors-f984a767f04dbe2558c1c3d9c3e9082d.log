@@ -1,0 +1,66 @@
+2025-04-09T18:20:27+00:00 CRITICAL Uncaught Error: Call to undefined function PHPMailer\PHPMailer\mail() in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/PHPMailer/PHPMailer.php:880
+Stack trace:
+#0 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/PHPMailer/PHPMailer.php(1968): PHPMailer\PHPMailer\PHPMailer->mailPassthru('shameka@abnat.c...', '=?us-ascii?Q?Us...', 'Congratulations...', 'Date: Wed, 9 Ap...', NULL)
+#1 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/PHPMailer/PHPMailer.php(1691): PHPMailer\PHPMailer\PHPMailer->mailSend('Date: Wed, 9 Ap...', 'Congratulations...')
+#2 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/PHPMailer/PHPMailer.php(1523): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/pluggable.php(546): PHPMailer\PHPMailer\PHPMailer->send()
+#4 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/user-registration/includes/class-ur-ajax.php(741): wp_mail(Array, 'User Registrati...', 'Congratulations...', Array)
+#5 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wp-hook.php(324): UR_AJAX::send_test_email('')
+#6 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#7 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#8 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-admin/admin-ajax.php(192): do_action('wp_ajax_user_re...')
+#9 {main}
+  thrown in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/PHPMailer/PHPMailer.php on line 880
+
+2025-04-11T00:37:15+00:00 CRITICAL Uncaught Error: Call to undefined method MP_Custom_Layout::Hours_input() in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/ecab-taxi-booking-manager/templates/registration/extra_service.php:55
+Stack trace:
+#0 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/ecab-taxi-booking-manager/Frontend/MPTBM_Transport_Search.php(106): include()
+#1 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wp-hook.php(324): MPTBM_Transport_Search->get_mptbm_extra_service('')
+#2 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#3 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#4 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-admin/admin-ajax.php(192): do_action('wp_ajax_get_mpt...')
+#5 {main}
+  thrown in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/ecab-taxi-booking-manager/templates/registration/extra_service.php on line 55
+
+2025-04-11T00:38:51+00:00 CRITICAL Uncaught Error: Call to undefined method MP_Custom_Layout::Hours_input() in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/ecab-taxi-booking-manager/templates/registration/extra_service.php:55
+Stack trace:
+#0 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/ecab-taxi-booking-manager/Frontend/MPTBM_Transport_Search.php(106): include()
+#1 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wp-hook.php(324): MPTBM_Transport_Search->get_mptbm_extra_service('')
+#2 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#3 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#4 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-admin/admin-ajax.php(192): do_action('wp_ajax_get_mpt...')
+#5 {main}
+  thrown in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/ecab-taxi-booking-manager/templates/registration/extra_service.php on line 55
+
+2025-04-11T00:40:40+00:00 CRITICAL Uncaught Error: Call to undefined method MP_Custom_Layout::Hours_input() in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/ecab-taxi-booking-manager/templates/registration/extra_service.php:55
+Stack trace:
+#0 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/ecab-taxi-booking-manager/Frontend/MPTBM_Transport_Search.php(106): include()
+#1 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wp-hook.php(324): MPTBM_Transport_Search->get_mptbm_extra_service('')
+#2 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#3 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#4 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-admin/admin-ajax.php(192): do_action('wp_ajax_get_mpt...')
+#5 {main}
+  thrown in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/ecab-taxi-booking-manager/templates/registration/extra_service.php on line 55
+
+2025-04-11T00:44:10+00:00 CRITICAL Uncaught Error: Call to undefined method MP_Custom_Layout::Hours_input() in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/ecab-taxi-booking-manager/templates/registration/extra_service.php:55
+Stack trace:
+#0 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/ecab-taxi-booking-manager/Frontend/MPTBM_Transport_Search.php(106): include()
+#1 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wp-hook.php(324): MPTBM_Transport_Search->get_mptbm_extra_service('')
+#2 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#3 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#4 /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-admin/admin-ajax.php(192): do_action('wp_ajax_get_mpt...')
+#5 {main}
+  thrown in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/ecab-taxi-booking-manager/templates/registration/extra_service.php on line 55
+
+2025-05-17T04:03:13+00:00 CRITICAL Allowed memory size of 134217728 bytes exhausted (tried to allocate 126976 bytes) in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wpdb.php on line 2351
+
+2025-05-17T04:03:13+00:00 CRITICAL Allowed memory size of 134217728 bytes exhausted (tried to allocate 126976 bytes) in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wpdb.php on line 2351
+
+2025-05-17T04:03:15+00:00 CRITICAL Allowed memory size of 134217728 bytes exhausted (tried to allocate 126976 bytes) in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-includes/class-wpdb.php on line 2351
+
+2025-05-31T21:33:58+00:00 CRITICAL Allowed memory size of 134217728 bytes exhausted (tried to allocate 32768 bytes) in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/woocommerce/src/Blocks/BlockTypes/Checkout.php on line 420
+
+2025-06-03T05:36:33+00:00 CRITICAL Allowed memory size of 134217728 bytes exhausted (tried to allocate 65536 bytes) in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/elementor/modules/landing-pages/module.php on line 131
+
+2025-06-03T05:39:04+00:00 CRITICAL Allowed memory size of 134217728 bytes exhausted (tried to allocate 65536 bytes) in /home/wjbjwspo/gracioushearts.abnat.com.ng/wp-content/plugins/elementor/modules/elements-color-picker/module.php on line 19
+

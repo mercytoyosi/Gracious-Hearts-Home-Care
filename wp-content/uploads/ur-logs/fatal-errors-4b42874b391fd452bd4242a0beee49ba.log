@@ -1,0 +1,402 @@
+2025-06-15T12:05:17+00:00 CRITICAL Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/core/entries/action.php:937
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/core/entries/action.php(937): json_decode()
+#1 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/core/forms/action.php(226): MetForm\Core\Entries\Action->get_fields()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/traits/quiz-control.php(21): MetForm\Core\Forms\Action->get_all_data()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/widgets/text/text.php(51): Elementor\MetForm_Input_Text->get_form_type()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php(2435): Elementor\MetForm_Input_Text->register_controls()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/base/widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/base/widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/managers/widgets.php(403): Elementor\Widget_Base->get_stack()
+#9 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config()
+#10 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/core/common/modules/ajax/module.php(176): call_user_func()
+#11 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request()
+#12 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#13 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#14 /home/u890683004/domains/graciousheartshc.com/public_html/wp-admin/admin-ajax.php(192): do_action()
+#15 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/core/entries/action.php on line 937
+
+2025-06-15T12:06:56+00:00 CRITICAL Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/core/entries/action.php:937
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/core/entries/action.php(937): json_decode()
+#1 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/core/forms/action.php(226): MetForm\Core\Entries\Action->get_fields()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/traits/quiz-control.php(21): MetForm\Core\Forms\Action->get_all_data()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/widgets/text/text.php(51): Elementor\MetForm_Input_Text->get_form_type()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php(2435): Elementor\MetForm_Input_Text->register_controls()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/base/widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/base/widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/managers/widgets.php(403): Elementor\Widget_Base->get_stack()
+#9 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config()
+#10 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/core/common/modules/ajax/module.php(176): call_user_func()
+#11 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request()
+#12 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#13 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#14 /home/u890683004/domains/graciousheartshc.com/public_html/wp-admin/admin-ajax.php(192): do_action()
+#15 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/core/entries/action.php on line 937
+
+2025-06-15T12:31:51+00:00 CRITICAL Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/core/entries/action.php:937
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/core/entries/action.php(937): json_decode()
+#1 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/core/forms/action.php(226): MetForm\Core\Entries\Action->get_fields()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/traits/quiz-control.php(21): MetForm\Core\Forms\Action->get_all_data()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/widgets/text/text.php(51): Elementor\MetForm_Input_Text->get_form_type()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php(2435): Elementor\MetForm_Input_Text->register_controls()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/base/widget-base.php(1049): Elementor\Controls_Stack->init_controls()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php(570): Elementor\Widget_Base->init_controls()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/base/widget-base.php(185): Elementor\Controls_Stack->get_stack()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/includes/managers/widgets.php(403): Elementor\Widget_Base->get_stack()
+#9 [internal function]: Elementor\Widgets_Manager->ajax_get_widget_types_controls_config()
+#10 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/elementor/core/common/modules/ajax/module.php(176): call_user_func()
+#11 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request()
+#12 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#13 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#14 /home/u890683004/domains/graciousheartshc.com/public_html/wp-admin/admin-ajax.php(192): do_action()
+#15 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/metform/core/entries/action.php on line 937
+
+2025-07-06T21:00:03+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-06T21:00:03+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-06T21:00:03+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-07T09:55:52+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-07T09:55:52+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-07T09:55:52+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-13T18:40:41+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-13T18:40:41+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-13T18:40:41+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-17T04:35:05+00:00 CRITICAL Cannot redeclare elFinderAutoloader() (previously declared in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/file-manager/libs/elFinder/php/autoload.php:5) in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/wp-file-manager/lib/php/autoload.php on line 5
+
+2025-07-17T04:35:05+00:00 CRITICAL Cannot redeclare elFinderAutoloader() (previously declared in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/file-manager/libs/elFinder/php/autoload.php:5) in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/wp-file-manager/lib/php/autoload.php on line 5
+
+2025-07-17T04:35:05+00:00 CRITICAL Cannot redeclare elFinderAutoloader() (previously declared in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/file-manager/libs/elFinder/php/autoload.php:5) in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/wp-file-manager/lib/php/autoload.php on line 5
+
+2025-07-20T18:42:52+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-20T18:42:52+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-20T18:42:52+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-27T18:40:42+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-27T18:40:42+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-07-27T18:40:42+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-08-10T18:58:13+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-08-10T18:58:13+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-08-10T18:58:13+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-08-17T18:47:32+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-08-17T18:47:32+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-08-17T18:47:32+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-08-24T18:41:37+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-08-24T18:41:37+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+
+2025-08-24T18:41:37+00:00 CRITICAL Uncaught DivisionByZeroError: Division by zero in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php:193
+Stack trace:
+#0 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php(86): MasterStudy\Lms\Libraries\Mixpanel_Posts::get_average_sections_count()
+#1 [internal function]: MasterStudy\Lms\Libraries\Mixpanel_Posts::register_data()
+#2 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(35): call_user_func()
+#3 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel.php(40): MasterStudy\Lms\Libraries\Mixpanel->collect_data()
+#4 /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/init.php(16): MasterStudy\Lms\Libraries\Mixpanel->execute()
+#5 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(324): init_mixpanel()
+#6 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#7 /home/u890683004/domains/graciousheartshc.com/public_html/wp-includes/plugin.php(565): WP_Hook->do_action()
+#8 /home/u890683004/domains/graciousheartshc.com/public_html/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/u890683004/domains/graciousheartshc.com/public_html/wp-content/plugins/masterstudy-lms-learning-management-system/_core/libraries/mixpanel/class-mixpanel-posts.php on line 193
+

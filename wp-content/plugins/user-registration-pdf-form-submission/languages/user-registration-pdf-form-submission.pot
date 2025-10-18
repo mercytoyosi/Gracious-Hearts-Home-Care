@@ -1,0 +1,375 @@
+# Copyright (C) 2022 WPEverest
+# This file is distributed under the GNU General Public License v3.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: User Registration PDF Form Submission 1.1.3\n"
+"Report-Msgid-Bugs-To: help@wpeverest.com\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2022-09-26T03:17:13+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.6.0\n"
+"X-Domain: user-registration-pdf-form-submission\n"
+
+#. Plugin Name of the plugin
+msgid "User Registration PDF Form Submission"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://wpeverest.com/wordpress-plugins/user-registration/pdf-form-submission"
+msgstr ""
+
+#. Description of the plugin
+msgid "Generate PDF for registered users."
+msgstr ""
+
+#. Author of the plugin
+msgid "WPEverest"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://wpeverest.com"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:62
+msgid "Enable PDF submission to Admin"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:70
+msgid "Whether to attach a PDF containing the form data with the admin email."
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:74
+msgid "Enable PDF submission to User"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:82
+msgid "Whether to attach a PDF containing the form data with the user email."
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:109
+msgctxt "The action on users list page"
+msgid "Export PDF"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:216
+msgid "User Account Details"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:339
+msgid "Approved"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:342
+msgid "Pending"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:345
+msgid "Denied"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:350
+msgid "User ID"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:351
+msgid "User Role"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:352
+msgid "User Status"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:353
+msgid "User Registration Date"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:366
+msgid "Billing Country"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:367
+msgid "Billing First Name"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:368
+msgid "Billing Last Name"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:369
+msgid "Billing Company"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:370
+msgid "Billing Address 1"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:371
+msgid "Billing Address 2"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:372
+msgid "Billing City"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:373
+msgid "Billing State"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:374
+msgid "Billing Post Code"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:375
+msgid "Billing Email"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:376
+msgid "Billing Phone"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:389
+msgid "Shipping Country"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:390
+msgid "Shipping First Name"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:391
+msgid "Shipping Last Name"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:392
+msgid "Shipping Company"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:393
+msgid "Shipping Address 1"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:394
+msgid "Shipping Address 2"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:395
+msgid "Shipping City"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:396
+msgid "Shipping State"
+msgstr ""
+
+#: includes/admin/class-ur-pdf-admin.php:397
+msgid "Shipping Postcode"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:26
+#: includes/admin/settings/class-urpdf-setting.php:37
+msgid "PDF Submission"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:40
+msgid "General"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:45
+msgid "PDF Template"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:52
+msgid "Left Header"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:56
+msgid "Center Header"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:60
+msgid "Right Header"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:67
+#: includes/admin/settings/class-urpdf-setting.php:86
+msgid "Header Logo"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:68
+msgid "Set the logo in header when generating PDFs."
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:74
+msgid "Header Details"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:83
+msgid "Form Name"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:84
+msgid "Site Title"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:85
+msgid "Site URL"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:90
+msgid "Custom Header Text"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:91
+msgid "Set your own custom header text in PDFs"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:98
+msgid "Paper Size"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:99
+msgid "Set the default paper size used when generating PDFs."
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:107
+msgid "A4 (210 x 297mm)"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:108
+msgid "Letter (8.5 x 11in)"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:109
+msgid "Legal (8.5 x 14in)"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:110
+msgid "Ledger / Tabloid (11 x 17in)"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:111
+msgid "Executive (7 x 10in)"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:116
+msgid "Orientation"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:117
+msgid "Set the default orientation when generating PDFs."
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:123
+msgid "Portrait"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:124
+msgid "Landscape"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:128
+msgid "Font"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:129
+msgid "Set the default font used when generating PDFs."
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:150
+msgid "Font Size (Pt)"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:151
+msgid "Set the default font size used when generating PDFs."
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:159
+msgid "Font Color"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:160
+msgid "Set the default font color used when generating PDFs."
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:168
+msgid "Background Color"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:169
+msgid "Set the default background color used when generating PDFs."
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:177
+msgid "Header Font Color"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:178
+msgid "Set the default font color for header used when generating PDFs."
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:186
+msgid "Header Background Color"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:187
+msgid "Set the default background color for header used when generating PDFs."
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:195
+msgid "Enable Multi Column PDF"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:196
+msgid "Two column pdf is generated from the two column form."
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:203
+msgid "Reverse Text (RTL)"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:204
+msgid "Script like Arabic and Hebrew are written right to left."
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:211
+msgid "Print User Default Fields"
+msgstr ""
+
+#: includes/admin/settings/class-urpdf-setting.php:219
+msgid "Hide Empty Fields"
+msgstr ""
+
+#: includes/class-ur-pdf-frontend.php:90
+msgid "User Details"
+msgstr ""
+
+#: includes/class-ur-pdf-frontend.php:100
+msgid "Billing Details"
+msgstr ""
+
+#: includes/class-ur-pdf-frontend.php:112
+msgid "Shipping Details"
+msgstr ""
+
+#: includes/function-ur-pdf-core.php:18
+msgid "Please install <code>user-registration-pro</code> plugin to use <code>user-registration-pdf-submission</code> addon."
+msgstr ""
+
+#: includes/function-ur-pdf-core.php:27
+msgid "Please activate <code>user-registration-pro</code> plugin to use <code>user-registration-pdf-submission</code> addon."
+msgstr ""
+
+#: includes/function-ur-pdf-core.php:39
+msgid "Please update your <code>user-registration</code> plugin(to at least 1.1.0 version) to use <code>user-registration-pdf-form-submission</code> addon."
+msgstr ""
+
+#: includes/function-ur-pdf-core.php:44
+msgid "Please update your <code>user-registration-pro</code> plugin(to at least 3.0.0 version) to use <code>user-registration-pdf-form-submission</code> addon."
+msgstr ""
+
+#: user-registration-pdf-form-submission.php:67
+#: user-registration-pdf-form-submission.php:76
+msgid "Cheatin&#8217; huh?"
+msgstr ""
